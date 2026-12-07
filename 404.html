@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Brûlerie de Chanaz devient Terroir Café</title>
+<meta name="description" content="La boutique en ligne de la Brûlerie de Chanaz est fermée. Nos cafés et thés se commandent désormais sur terroircafe.fr.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+  :root { --noir: #181818; --vert: #758b6d; --vert-fonce: #5e7157; --vert-hover: #4d5d47; --creme: #f6f3ee; --texte: #3a3a3a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh; min-height: 100dvh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 2rem 1rem;
+    background: var(--creme); color: var(--texte);
+    font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    width: 100%; max-width: 46rem;
+    background: #fff; border-top: 6px solid var(--vert);
+    padding: clamp(2rem, 6vw, 3rem) clamp(1.25rem, 5vw, 3.5rem) clamp(2rem, 5vw, 2.75rem);
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 12px 40px rgba(0,0,0,.06);
+  }
+  .ancien { display: block; width: 180px; max-width: 60%; height: auto; margin: 0 auto; }
+  .fleche { display: block; margin: 1.25rem auto; color: var(--vert); font-size: 1.5rem; line-height: 1; }
+  .nouveau { display: block; width: 340px; max-width: 85%; height: auto; margin: 0 auto 2.25rem; }
+  h1 {
+    margin: 0 0 1.25rem; color: var(--noir);
+    font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.25; font-weight: 700; letter-spacing: .01em;
+  }
+  p { margin: 0 0 1rem; text-wrap: pretty; overflow-wrap: anywhere; }
+  h1 { text-wrap: balance; }
+  .bouton {
+    display: inline-block; margin: 1.25rem 0 1.75rem; padding: .95rem 2.25rem;
+    background: var(--vert-fonce); color: #fff; text-decoration: none; font-weight: 700; letter-spacing: .02em; white-space: nowrap;
+    border-radius: 999px; transition: background .15s;
+  }
+  .bouton:hover, .bouton:focus-visible { background: var(--vert-hover); }
+  @media (max-width: 480px) { .bouton { display: block; white-space: normal; padding: .9rem .75rem; font-size: 1rem; } }
+  .bouton:focus-visible { outline: 3px solid var(--noir); outline-offset: 3px; }
+  .note {
+    margin: 0; padding-top: 1.5rem; border-top: 1px solid #e6e1d8;
+    font-size: 1rem; color: #444;
+  }
+  .note a { color: var(--vert-hover); font-weight: 600; }
+  footer { margin-top: 1.5rem; font-size: .85rem; color: #666; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <img class="ancien" src="/assets/bdc-logo.png" width="350" height="222" alt="La Brûlerie de Chanaz, artisan torréfacteur">
+  <span class="fleche" aria-hidden="true">↓</span>
+  <img class="nouveau" src="/assets/tc-logo.png" width="1000" height="163" alt="Terroir Café">
+
+  <h1>La Brûlerie de Chanaz devient Terroir&nbsp;Café</h1>
+  <p>Notre boutique en ligne bruleriedechanaz.com est désormais fermée. Merci pour votre fidélité&nbsp;!</p>
+  <p>Vous retrouverez nos cafés, nos thés et notre savoir-faire d’artisan torréfacteur sur notre nouveau site.</p>
+
+  <a class="bouton" href="https://www.terroircafe.fr/">Commander sur terroircafe.fr</a>
+
+  <p class="note">Votre compte client de la Brûlerie de Chanaz n’a pas été transféré sur terroircafe.fr. Une question&nbsp;? <a href="https://www.terroircafe.fr/nous-contacter">Contactez-nous</a>.</p>
+</main>
+<footer>Terroir Café · L’art de la torréfaction</footer>
+</body>
+</html>
